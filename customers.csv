@@ -1,0 +1,121 @@
+customer_id,customer_name,email,phone,city,state,registration_date
+1,Krishna Sharma,krishna.sharma1@example.com,9896233790,Delhi,Delhi,2022-05-17
+2,Myra Iyer,myra.iyer2@example.com,9890779946,Mumbai,Maharashtra,2024-10-17
+3,Matthew Gupta,matthew.gupta3@example.com,9734036506,Kolkata,West Bengal,2021-03-07
+4,Vivaan Gupta,vivaan.gupta4@example.com,9334760738,Chennai,Tamil Nadu,2023-11-01
+5,Joseph Sharma,joseph.sharma5@example.com,9702632297,Chennai,Tamil Nadu,2024-08-23
+6,Matthew Brown,matthew.brown6@example.com,9336696312,Ahmedabad,Gujarat,2024-04-21
+7,Kavya Sharma,kavya.sharma7@example.com,9914763202,Kochi,Kerala,2021-11-23
+8,Isabella Smith,isabella.smith8@example.com,9398362082,Bengaluru,Karnataka,2022-03-17
+9,Emma Reddy,emma.reddy9@example.com,9199585092,Kolkata,West Bengal,2021-07-18
+10,Michael Johnson,michael.johnson10@example.com,9748245888,Delhi,Delhi,2021-03-30
+11,Mia Davis,mia.davis11@example.com,9234031070,Indore,Madhya Pradesh,2023-02-15
+12,Sai Davis,sai.davis12@example.com,9414797776,Nagpur,Maharashtra,2024-07-11
+13,Abigail Johnson,abigail.johnson13@example.com,9719927151,Chennai,Tamil Nadu,2021-05-23
+14,Aditya Patel,aditya.patel14@example.com,9930075810,Delhi,Delhi,2021-06-13
+15,Myra Reddy,myra.reddy15@example.com,9508157429,Delhi,Delhi,2023-07-18
+16,Olivia Nair,olivia.nair16@example.com,9497478786,Pune,Maharashtra,2022-03-06
+17,Kavya Gupta,kavya.gupta17@example.com,9754049436,Chandigarh,Punjab,2021-12-17
+18,Matthew Patel,matthew.patel18@example.com,9275452091,Ahmedabad,Gujarat,2023-02-17
+19,Kavya Davis,kavya.davis19@example.com,9335809993,Chandigarh,Punjab,2022-10-27
+20,Vihaan Patel,vihaan.patel20@example.com,9982403818,Hyderabad,Telangana,2022-10-09
+21,Sophia Singh,sophia.singh21@example.com,9171069472,Chennai,Tamil Nadu,2024-03-07
+22,John Rao,john.rao22@example.com,9803771909,Ahmedabad,Gujarat,2023-03-22
+23,Mia Iyer,mia.iyer23@example.com,9384412919,Bengaluru,Karnataka,2022-05-21
+24,Harper Davis,harper.davis24@example.com,9382116655,Bhopal,Madhya Pradesh,2024-04-12
+25,Isabella Rodriguez,isabella.rodriguez25@example.com,9528853029,Pune,Maharashtra,2022-03-26
+26,Ishaan Miller,ishaan.miller26@example.com,9629908599,Mumbai,Maharashtra,2021-04-07
+27,Krishna Iyer,krishna.iyer27@example.com,9773715057,Bengaluru,Karnataka,2024-10-25
+28,Isabella Martinez,isabella.martinez28@example.com,9168212356,Kolkata,West Bengal,2023-02-21
+29,Joseph Jones,joseph.jones29@example.com,9668132202,Delhi,Delhi,2024-02-08
+30,Aarav Reddy,aarav.reddy30@example.com,9831980933,Indore,Madhya Pradesh,2024-01-05
+31,Kavya Smith,kavya.smith31@example.com,9219778234,Delhi,Delhi,2023-06-10
+32,Ananya Jones,ananya.jones32@example.com,9103484630,Bhopal,Madhya Pradesh,2022-06-24
+33,Daniel Nair,daniel.nair33@example.com,9645119047,Indore,Madhya Pradesh,2021-08-06
+34,Meera Miller,meera.miller34@example.com,9753876785,Chennai,Tamil Nadu,2021-11-10
+35,Olivia Nair,olivia.nair35@example.com,9679153816,Kochi,Kerala,2023-12-23
+36,Aarav Martinez,aarav.martinez36@example.com,9448059918,Ahmedabad,Gujarat,2021-02-09
+37,Krishna Johnson,krishna.johnson37@example.com,9992994062,Kochi,Kerala,2022-09-22
+38,Aarohi Verma,aarohi.verma38@example.com,9358633898,Indore,Madhya Pradesh,2024-03-07
+39,Sai Gupta,sai.gupta39@example.com,9885879795,Ahmedabad,Gujarat,2021-05-22
+40,Matthew Iyer,matthew.iyer40@example.com,9237859287,Chandigarh,Punjab,2023-09-01
+41,Harper Nair,harper.nair41@example.com,9384602384,Jaipur,Rajasthan,2024-05-27
+42,Isabella Rao,isabella.rao42@example.com,9679064766,Kochi,Kerala,2022-02-16
+43,Meera Williams,meera.williams43@example.com,9821218382,Chandigarh,Punjab,2023-02-04
+44,Robert Miller,robert.miller44@example.com,9584779555,Mumbai,Maharashtra,2022-05-23
+45,Myra Gupta,myra.gupta45@example.com,9463016614,Hyderabad,Telangana,2024-04-19
+46,Harper Patel,harper.patel46@example.com,9731832764,Chennai,Tamil Nadu,2021-01-15
+47,Arjun Verma,arjun.verma47@example.com,9345824373,Mumbai,Maharashtra,2021-03-06
+48,Emma Gupta,emma.gupta48@example.com,9652070932,Chennai,Tamil Nadu,2022-07-25
+49,Charlotte Rao,charlotte.rao49@example.com,9678998028,Bengaluru,Karnataka,2024-03-15
+50,Andrew Garcia,andrew.garcia50@example.com,9360916298,Kochi,Kerala,2023-08-27
+51,James Rao,james.rao51@example.com,9201281557,Mumbai,Maharashtra,2024-09-11
+52,Isabella Johnson,isabella.johnson52@example.com,9554814084,Kolkata,West Bengal,2023-08-15
+53,Vihaan Reddy,vihaan.reddy53@example.com,9165082363,Kolkata,West Bengal,2022-11-26
+54,Reyansh Patel,reyansh.patel54@example.com,9305718272,Chennai,Tamil Nadu,2024-01-04
+55,Robert Iyer,robert.iyer55@example.com,9552991960,Bengaluru,Karnataka,2022-07-25
+56,Mia Patel,mia.patel56@example.com,9180943908,Ahmedabad,Gujarat,2024-02-02
+57,Reyansh Verma,reyansh.verma57@example.com,9800235246,Jaipur,Rajasthan,2021-01-31
+58,Sai Patel,sai.patel58@example.com,9278575192,Kolkata,West Bengal,2023-09-22
+59,David Rao,david.rao59@example.com,9530613729,Indore,Madhya Pradesh,2021-05-01
+60,Ananya Williams,ananya.williams60@example.com,9102314313,Kolkata,West Bengal,2022-06-28
+61,Mia Kumar,mia.kumar61@example.com,9554200826,Bhopal,Madhya Pradesh,2024-02-13
+62,Charlotte Iyer,charlotte.iyer62@example.com,9303901283,Delhi,Delhi,2022-03-22
+63,Vihaan Rodriguez,vihaan.rodriguez63@example.com,9889991777,Jaipur,Rajasthan,2021-05-05
+64,John Verma,john.verma64@example.com,9153839920,Lucknow,Uttar Pradesh,2023-09-04
+65,Daniel Miller,daniel.miller65@example.com,9269042105,Hyderabad,Telangana,2023-11-07
+66,Sai Nair,sai.nair66@example.com,9173574218,Lucknow,Uttar Pradesh,2021-05-20
+67,Aarohi Williams,aarohi.williams67@example.com,9228727266,Indore,Madhya Pradesh,2024-03-12
+68,Aarohi Rodriguez,aarohi.rodriguez68@example.com,9738360085,Hyderabad,Telangana,2024-06-22
+69,Sai Brown,sai.brown69@example.com,9805849060,Lucknow,Uttar Pradesh,2024-03-03
+70,Amelia Smith,amelia.smith70@example.com,9379995032,Chennai,Tamil Nadu,2024-10-03
+71,John Patel,john.patel71@example.com,9385201412,Kolkata,West Bengal,2021-09-26
+72,Meera Jones,meera.jones72@example.com,9439492674,Indore,Madhya Pradesh,2021-05-29
+73,Aarav Jones,aarav.jones73@example.com,9766964667,Lucknow,Uttar Pradesh,2021-07-24
+74,Arjun Davis,arjun.davis74@example.com,9328872698,Jaipur,Rajasthan,2022-06-28
+75,Ishaan Johnson,ishaan.johnson75@example.com,9173864104,Indore,Madhya Pradesh,2022-05-16
+76,Olivia Kumar,olivia.kumar76@example.com,9269379374,Ahmedabad,Gujarat,2024-01-18
+77,Meera Martinez,meera.martinez77@example.com,9966616964,Chandigarh,Punjab,2023-12-20
+78,Aarav Davis,aarav.davis78@example.com,9421455482,Indore,Madhya Pradesh,2024-09-20
+79,Reyansh Iyer,reyansh.iyer79@example.com,9383968123,Mumbai,Maharashtra,2021-08-08
+80,Harper Iyer,harper.iyer80@example.com,9392431670,Delhi,Delhi,2024-05-23
+81,Aadhya Smith,aadhya.smith81@example.com,9318610946,Chandigarh,Punjab,2024-07-22
+82,Anika Miller,anika.miller82@example.com,9624557080,Delhi,Delhi,2021-04-15
+83,Sai Brown,sai.brown83@example.com,9990505735,Delhi,Delhi,2021-04-01
+84,Aarav Smith,aarav.smith84@example.com,9927982963,Bengaluru,Karnataka,2024-07-28
+85,Anika Nair,anika.nair85@example.com,9895890631,Ahmedabad,Gujarat,2024-02-04
+86,Isabella Davis,isabella.davis86@example.com,9110382761,Mumbai,Maharashtra,2021-06-04
+87,Rohan Davis,rohan.davis87@example.com,9138684919,Nagpur,Maharashtra,2023-01-27
+88,Evelyn Davis,evelyn.davis88@example.com,9259014493,Kolkata,West Bengal,2021-09-19
+89,Aditya Kumar,aditya.kumar89@example.com,9491541578,Indore,Madhya Pradesh,2021-03-23
+90,Michael Rao,michael.rao90@example.com,9832363533,Chennai,Tamil Nadu,2024-09-27
+91,Reyansh Johnson,reyansh.johnson91@example.com,9937643439,Jaipur,Rajasthan,2023-04-13
+92,Abigail Iyer,abigail.iyer92@example.com,9354194771,Nagpur,Maharashtra,2021-11-29
+93,Diya Brown,diya.brown93@example.com,9126614158,Bengaluru,Karnataka,2022-11-12
+94,James Patel,james.patel94@example.com,9386480450,Bengaluru,Karnataka,2021-08-10
+95,William Verma,william.verma95@example.com,9605399561,Chennai,Tamil Nadu,2022-02-13
+96,Mia Johnson,mia.johnson96@example.com,9427696198,Nagpur,Maharashtra,2022-04-12
+97,Myra Sharma,myra.sharma97@example.com,9808705238,Chennai,Tamil Nadu,2023-03-28
+98,Emma Singh,emma.singh98@example.com,9174539964,Kochi,Kerala,2022-07-26
+99,Michael Miller,michael.miller99@example.com,9529151399,Chandigarh,Punjab,2024-01-04
+100,Emma Sharma,emma.sharma100@example.com,9223847257,Indore,Madhya Pradesh,2022-06-19
+101,Diya Rodriguez,diya.rodriguez101@example.com,9385042337,Hyderabad,Telangana,2021-08-11
+102,Joseph Brown,joseph.brown102@example.com,9471178705,Bhopal,Madhya Pradesh,2022-10-05
+103,Isabella Martinez,isabella.martinez103@example.com,9649136331,Mumbai,Maharashtra,2023-02-28
+104,Andrew Rao,andrew.rao104@example.com,9373506211,Hyderabad,Telangana,2023-06-13
+105,Aarav Miller,aarav.miller105@example.com,9965984448,Jaipur,Rajasthan,2024-10-05
+106,Saanvi Johnson,saanvi.johnson106@example.com,9563102056,Mumbai,Maharashtra,2024-09-22
+107,Emma Martinez,emma.martinez107@example.com,9437064353,Chandigarh,Punjab,2021-09-13
+108,Meera Miller,meera.miller108@example.com,9432091877,Chandigarh,Punjab,2023-04-17
+109,John Williams,john.williams109@example.com,9848621833,Delhi,Delhi,2024-02-10
+110,Ishaan Rao,ishaan.rao110@example.com,9551450815,Chandigarh,Punjab,2023-02-16
+111,Diya Martinez,diya.martinez111@example.com,9711072118,Delhi,Delhi,2023-04-12
+112,Harper Sharma,harper.sharma112@example.com,9426283245,Delhi,Delhi,2022-03-07
+113,Isabella Rodriguez,isabella.rodriguez113@example.com,9751397897,Chandigarh,Punjab,2022-10-22
+114,Mia Jones,mia.jones114@example.com,9574765466,Chandigarh,Punjab,2022-03-14
+115,Daniel Garcia,daniel.garcia115@example.com,9952266893,Indore,Madhya Pradesh,2021-12-14
+116,Sai Kumar,sai.kumar116@example.com,9653462378,Chandigarh,Punjab,2024-07-20
+117,Abigail Smith,abigail.smith117@example.com,9200273738,Nagpur,Maharashtra,2022-04-27
+118,Meera Patel,meera.patel118@example.com,9966040317,Chennai,Tamil Nadu,2021-10-29
+119,Vivaan Verma,vivaan.verma119@example.com,9362897676,Ahmedabad,Gujarat,2024-06-05
+120,Arjun Jones,arjun.jones120@example.com,9545002643,Indore,Madhya Pradesh,2024-07-13

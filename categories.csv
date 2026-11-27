@@ -1,0 +1,121 @@
+category_id,category_name,description
+1,Premium Electronics,Premium Electronics products and accessories for everyday needs
+2,Premium Clothing,Premium Clothing products and accessories for everyday needs
+3,Premium Home & Kitchen,Premium Home & Kitchen products and accessories for everyday needs
+4,Premium Books,Premium Books products and accessories for everyday needs
+5,Premium Sports & Outdoors,Premium Sports & Outdoors products and accessories for everyday needs
+6,Premium Toys & Games,Premium Toys & Games products and accessories for everyday needs
+7,Premium Beauty & Personal Care,Premium Beauty & Personal Care products and accessories for everyday needs
+8,Premium Automotive,Premium Automotive products and accessories for everyday needs
+9,Premium Grocery,Premium Grocery products and accessories for everyday needs
+10,Premium Health & Wellness,Premium Health & Wellness products and accessories for everyday needs
+11,Premium Furniture,Premium Furniture products and accessories for everyday needs
+12,Premium Office Supplies,Premium Office Supplies products and accessories for everyday needs
+13,Premium Pet Supplies,Premium Pet Supplies products and accessories for everyday needs
+14,Premium Garden & Outdoor,Premium Garden & Outdoor products and accessories for everyday needs
+15,Premium Jewelry,Premium Jewelry products and accessories for everyday needs
+16,Premium Shoes,Premium Shoes products and accessories for everyday needs
+17,Premium Music Instruments,Premium Music Instruments products and accessories for everyday needs
+18,Premium Baby Products,Premium Baby Products products and accessories for everyday needs
+19,Premium Mobile Accessories,Premium Mobile Accessories products and accessories for everyday needs
+20,Premium Computer Accessories,Premium Computer Accessories products and accessories for everyday needs
+21,Budget Electronics,Budget Electronics products and accessories for everyday needs
+22,Budget Clothing,Budget Clothing products and accessories for everyday needs
+23,Budget Home & Kitchen,Budget Home & Kitchen products and accessories for everyday needs
+24,Budget Books,Budget Books products and accessories for everyday needs
+25,Budget Sports & Outdoors,Budget Sports & Outdoors products and accessories for everyday needs
+26,Budget Toys & Games,Budget Toys & Games products and accessories for everyday needs
+27,Budget Beauty & Personal Care,Budget Beauty & Personal Care products and accessories for everyday needs
+28,Budget Automotive,Budget Automotive products and accessories for everyday needs
+29,Budget Grocery,Budget Grocery products and accessories for everyday needs
+30,Budget Health & Wellness,Budget Health & Wellness products and accessories for everyday needs
+31,Budget Furniture,Budget Furniture products and accessories for everyday needs
+32,Budget Office Supplies,Budget Office Supplies products and accessories for everyday needs
+33,Budget Pet Supplies,Budget Pet Supplies products and accessories for everyday needs
+34,Budget Garden & Outdoor,Budget Garden & Outdoor products and accessories for everyday needs
+35,Budget Jewelry,Budget Jewelry products and accessories for everyday needs
+36,Budget Shoes,Budget Shoes products and accessories for everyday needs
+37,Budget Music Instruments,Budget Music Instruments products and accessories for everyday needs
+38,Budget Baby Products,Budget Baby Products products and accessories for everyday needs
+39,Budget Mobile Accessories,Budget Mobile Accessories products and accessories for everyday needs
+40,Budget Computer Accessories,Budget Computer Accessories products and accessories for everyday needs
+41,Imported Electronics,Imported Electronics products and accessories for everyday needs
+42,Imported Clothing,Imported Clothing products and accessories for everyday needs
+43,Imported Home & Kitchen,Imported Home & Kitchen products and accessories for everyday needs
+44,Imported Books,Imported Books products and accessories for everyday needs
+45,Imported Sports & Outdoors,Imported Sports & Outdoors products and accessories for everyday needs
+46,Imported Toys & Games,Imported Toys & Games products and accessories for everyday needs
+47,Imported Beauty & Personal Care,Imported Beauty & Personal Care products and accessories for everyday needs
+48,Imported Automotive,Imported Automotive products and accessories for everyday needs
+49,Imported Grocery,Imported Grocery products and accessories for everyday needs
+50,Imported Health & Wellness,Imported Health & Wellness products and accessories for everyday needs
+51,Imported Furniture,Imported Furniture products and accessories for everyday needs
+52,Imported Office Supplies,Imported Office Supplies products and accessories for everyday needs
+53,Imported Pet Supplies,Imported Pet Supplies products and accessories for everyday needs
+54,Imported Garden & Outdoor,Imported Garden & Outdoor products and accessories for everyday needs
+55,Imported Jewelry,Imported Jewelry products and accessories for everyday needs
+56,Imported Shoes,Imported Shoes products and accessories for everyday needs
+57,Imported Music Instruments,Imported Music Instruments products and accessories for everyday needs
+58,Imported Baby Products,Imported Baby Products products and accessories for everyday needs
+59,Imported Mobile Accessories,Imported Mobile Accessories products and accessories for everyday needs
+60,Imported Computer Accessories,Imported Computer Accessories products and accessories for everyday needs
+61,Handmade Electronics,Handmade Electronics products and accessories for everyday needs
+62,Handmade Clothing,Handmade Clothing products and accessories for everyday needs
+63,Handmade Home & Kitchen,Handmade Home & Kitchen products and accessories for everyday needs
+64,Handmade Books,Handmade Books products and accessories for everyday needs
+65,Handmade Sports & Outdoors,Handmade Sports & Outdoors products and accessories for everyday needs
+66,Handmade Toys & Games,Handmade Toys & Games products and accessories for everyday needs
+67,Handmade Beauty & Personal Care,Handmade Beauty & Personal Care products and accessories for everyday needs
+68,Handmade Automotive,Handmade Automotive products and accessories for everyday needs
+69,Handmade Grocery,Handmade Grocery products and accessories for everyday needs
+70,Handmade Health & Wellness,Handmade Health & Wellness products and accessories for everyday needs
+71,Handmade Furniture,Handmade Furniture products and accessories for everyday needs
+72,Handmade Office Supplies,Handmade Office Supplies products and accessories for everyday needs
+73,Handmade Pet Supplies,Handmade Pet Supplies products and accessories for everyday needs
+74,Handmade Garden & Outdoor,Handmade Garden & Outdoor products and accessories for everyday needs
+75,Handmade Jewelry,Handmade Jewelry products and accessories for everyday needs
+76,Handmade Shoes,Handmade Shoes products and accessories for everyday needs
+77,Handmade Music Instruments,Handmade Music Instruments products and accessories for everyday needs
+78,Handmade Baby Products,Handmade Baby Products products and accessories for everyday needs
+79,Handmade Mobile Accessories,Handmade Mobile Accessories products and accessories for everyday needs
+80,Handmade Computer Accessories,Handmade Computer Accessories products and accessories for everyday needs
+81,Eco-Friendly Electronics,Eco-Friendly Electronics products and accessories for everyday needs
+82,Eco-Friendly Clothing,Eco-Friendly Clothing products and accessories for everyday needs
+83,Eco-Friendly Home & Kitchen,Eco-Friendly Home & Kitchen products and accessories for everyday needs
+84,Eco-Friendly Books,Eco-Friendly Books products and accessories for everyday needs
+85,Eco-Friendly Sports & Outdoors,Eco-Friendly Sports & Outdoors products and accessories for everyday needs
+86,Eco-Friendly Toys & Games,Eco-Friendly Toys & Games products and accessories for everyday needs
+87,Eco-Friendly Beauty & Personal Care,Eco-Friendly Beauty & Personal Care products and accessories for everyday needs
+88,Eco-Friendly Automotive,Eco-Friendly Automotive products and accessories for everyday needs
+89,Eco-Friendly Grocery,Eco-Friendly Grocery products and accessories for everyday needs
+90,Eco-Friendly Health & Wellness,Eco-Friendly Health & Wellness products and accessories for everyday needs
+91,Eco-Friendly Furniture,Eco-Friendly Furniture products and accessories for everyday needs
+92,Eco-Friendly Office Supplies,Eco-Friendly Office Supplies products and accessories for everyday needs
+93,Eco-Friendly Pet Supplies,Eco-Friendly Pet Supplies products and accessories for everyday needs
+94,Eco-Friendly Garden & Outdoor,Eco-Friendly Garden & Outdoor products and accessories for everyday needs
+95,Eco-Friendly Jewelry,Eco-Friendly Jewelry products and accessories for everyday needs
+96,Eco-Friendly Shoes,Eco-Friendly Shoes products and accessories for everyday needs
+97,Eco-Friendly Music Instruments,Eco-Friendly Music Instruments products and accessories for everyday needs
+98,Eco-Friendly Baby Products,Eco-Friendly Baby Products products and accessories for everyday needs
+99,Eco-Friendly Mobile Accessories,Eco-Friendly Mobile Accessories products and accessories for everyday needs
+100,Eco-Friendly Computer Accessories,Eco-Friendly Computer Accessories products and accessories for everyday needs
+101,Classic Electronics,Classic Electronics products and accessories for everyday needs
+102,Classic Clothing,Classic Clothing products and accessories for everyday needs
+103,Classic Home & Kitchen,Classic Home & Kitchen products and accessories for everyday needs
+104,Classic Books,Classic Books products and accessories for everyday needs
+105,Classic Sports & Outdoors,Classic Sports & Outdoors products and accessories for everyday needs
+106,Classic Toys & Games,Classic Toys & Games products and accessories for everyday needs
+107,Classic Beauty & Personal Care,Classic Beauty & Personal Care products and accessories for everyday needs
+108,Classic Automotive,Classic Automotive products and accessories for everyday needs
+109,Classic Grocery,Classic Grocery products and accessories for everyday needs
+110,Classic Health & Wellness,Classic Health & Wellness products and accessories for everyday needs
+111,Classic Furniture,Classic Furniture products and accessories for everyday needs
+112,Classic Office Supplies,Classic Office Supplies products and accessories for everyday needs
+113,Classic Pet Supplies,Classic Pet Supplies products and accessories for everyday needs
+114,Classic Garden & Outdoor,Classic Garden & Outdoor products and accessories for everyday needs
+115,Classic Jewelry,Classic Jewelry products and accessories for everyday needs
+116,Classic Shoes,Classic Shoes products and accessories for everyday needs
+117,Classic Music Instruments,Classic Music Instruments products and accessories for everyday needs
+118,Classic Baby Products,Classic Baby Products products and accessories for everyday needs
+119,Classic Mobile Accessories,Classic Mobile Accessories products and accessories for everyday needs
+120,Classic Computer Accessories,Classic Computer Accessories products and accessories for everyday needs

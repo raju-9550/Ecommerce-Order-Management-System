@@ -1,0 +1,121 @@
+product_id,product_name,category_id,price,stock_quantity,product_status
+1,Ergonomic Lamp,92,34847.08,253,active
+2,Organic Sunglasses,89,375.69,384,inactive
+3,Compact Backpack,100,21313.8,90,inactive
+4,Digital Mattress,60,2604.9,127,inactive
+5,Stainless Steel Jacket,18,40089.69,341,active
+6,Waterproof Yoga Mat,41,47505.98,456,active
+7,Adjustable Necklace,115,25287.43,425,inactive
+8,Rechargeable Monitor,21,37207.41,243,active
+9,Analog Chair,108,31918.31,392,active
+10,Rechargeable Sunglasses,31,13801.41,39,active
+11,Portable Blender,43,16052.51,276,active
+12,Organic Chair,50,34727.1,361,active
+13,Leather Shoes,43,27175.3,212,active
+14,Adjustable Shoes,50,45250.44,299,inactive
+15,Wireless Router,113,38302.17,194,active
+16,Cotton Notebook,97,19559.33,456,discontinued
+17,Leather Camera,96,36757.24,409,active
+18,Portable Sofa,29,13718.47,248,active
+19,Cotton Wallet,87,39926.3,370,active
+20,Rechargeable Tablet,17,49037.03,273,active
+21,Leather Toy Car,73,33182.69,42,active
+22,Organic Router,60,9167.28,133,active
+23,Portable Jacket,42,16940.28,450,active
+24,Analog Cookware Set,54,12687.35,41,active
+25,Digital Camera,7,49994.4,179,active
+26,Stainless Steel Trimmer,84,2107.88,15,inactive
+27,Portable Cookware Set,3,31103.65,122,active
+28,Foldable Backpack,73,47392.08,238,active
+29,Analog Mouse,22,30333.05,493,active
+30,Stainless Steel Trimmer v2,105,8270.91,159,active
+31,Wireless Tablet,40,28831.26,464,discontinued
+32,Leather Perfume,26,3891.22,353,inactive
+33,Portable Backpack,90,38645.8,435,active
+34,Analog Backpack,102,49192.83,400,active
+35,Waterproof Shoes,85,18590.49,259,active
+36,Wireless Router v2,54,41133.31,54,active
+37,Cotton Sunglasses,115,41451.49,362,active
+38,Organic Necklace,67,48276.14,138,active
+39,Compact Camera,100,24225.53,223,inactive
+40,Ergonomic Blender,42,42599.49,425,inactive
+41,Smart Monitor,58,12267.79,237,active
+42,Foldable Keyboard,44,1531.13,435,active
+43,Rechargeable Lamp,46,39910.83,174,active
+44,Ergonomic Perfume,113,13884.8,5,active
+45,Portable T-Shirt,31,36030.73,250,active
+46,Portable Perfume,61,32329.55,251,active
+47,Wireless T-Shirt,38,11156.66,354,active
+48,Foldable Toy Car,48,23714.7,271,active
+49,Digital Camera v2,43,17654.35,232,active
+50,Smart Chair,16,36091.09,161,active
+51,Waterproof Trimmer,89,9337.98,110,active
+52,Smart Necklace,76,48831.69,268,active
+53,Stainless Steel Cookware Set,25,14881.7,184,active
+54,Wireless Perfume,69,6415.49,23,discontinued
+55,Waterproof Notebook,90,47209.07,326,inactive
+56,Rechargeable Backpack,112,711.04,145,active
+57,Rechargeable Charger,24,48277.33,129,inactive
+58,Rechargeable Backpack v2,106,3359.64,251,active
+59,Foldable Wallet,7,7670.18,415,active
+60,Smart T-Shirt,32,6009.73,391,active
+61,Ergonomic Fan,80,11360.79,267,active
+62,Compact Jacket,39,43021.32,219,active
+63,Ergonomic Water Bottle,79,48008.43,50,inactive
+64,Portable Sunglasses,28,13304.84,41,active
+65,Organic Camera,10,7909.98,209,active
+66,Ergonomic Sofa,38,1727.73,147,active
+67,Digital Router,59,3650.87,119,inactive
+68,Analog Fan,81,29529.5,411,inactive
+69,Leather Backpack,70,11316.99,76,inactive
+70,Adjustable Watch,10,3074.94,405,active
+71,Digital Cookware Set,73,46066.51,224,active
+72,Digital Notebook,90,20184.18,139,active
+73,Rechargeable Jacket,11,29941.03,455,active
+74,Cotton Yoga Mat,33,1389.66,117,discontinued
+75,Adjustable Router,74,29396.43,10,discontinued
+76,Foldable Cookware Set,35,28853.72,390,active
+77,Rechargeable Mattress,84,22166.25,142,active
+78,Ergonomic Shoes,82,40729.82,496,active
+79,Cotton Shoes,43,16119.81,53,inactive
+80,Cotton Shoes v2,89,24822.9,339,inactive
+81,Adjustable Trimmer,71,1930.19,45,active
+82,Cotton Backpack,99,20267.34,263,inactive
+83,Wireless Wallet,112,27174.42,211,active
+84,Waterproof Mouse,80,37845.51,320,active
+85,Wireless Lamp,35,27505.06,474,active
+86,Compact Perfume,63,6158.16,498,active
+87,Analog Chair v2,91,8002.07,282,active
+88,Leather T-Shirt,29,49612.63,467,active
+89,Stainless Steel Sunglasses,107,7782.16,477,active
+90,Waterproof Perfume,35,20831.97,247,discontinued
+91,Portable Jacket v2,71,7316.63,97,inactive
+92,Waterproof Necklace,113,6910.77,35,active
+93,Analog Router,54,17058.77,403,active
+94,Adjustable Headphones,37,36328.94,428,active
+95,Foldable Sofa,111,7513.91,275,active
+96,Cotton Camera,98,27216.16,233,inactive
+97,Adjustable Lamp,90,12015.4,196,active
+98,Analog Shoes,6,15976.0,242,active
+99,Analog Keyboard,50,49420.86,405,inactive
+100,Organic Sofa,5,6398.69,494,active
+101,Adjustable Backpack,112,42266.47,51,active
+102,Rechargeable Headphones,93,7292.36,445,active
+103,Organic T-Shirt,61,39097.11,135,active
+104,Digital Keyboard,84,4106.73,168,inactive
+105,Adjustable Camera,49,47710.57,320,active
+106,Analog Sofa,112,27095.7,316,active
+107,Foldable Wallet v2,118,14439.21,116,active
+108,Leather Backpack v2,98,31723.02,446,active
+109,Organic Perfume,39,45179.86,23,active
+110,Wireless Notebook,46,18803.57,74,active
+111,Leather Toy Car v2,88,39645.72,87,active
+112,Ergonomic Router,49,31022.55,123,active
+113,Ergonomic Watch,30,23110.38,130,active
+114,Foldable Headphones,116,40250.19,461,active
+115,Waterproof Speaker,10,22141.32,176,discontinued
+116,Smart Sunglasses,55,34545.64,233,inactive
+117,Portable Keyboard,110,24211.08,121,active
+118,Cotton Toy Car,38,49634.33,151,active
+119,Adjustable Wallet,51,13795.57,289,inactive
+120,Analog Necklace,7,45538.79,381,active

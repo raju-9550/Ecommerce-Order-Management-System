@@ -1,0 +1,121 @@
+payment_id,order_id,payment_date,payment_method,payment_status,amount
+1,1,2024-07-14,Debit Card,Success,54659.59
+2,2,2022-12-27,Credit Card,Success,18385.65
+3,3,2024-02-14,UPI,Failed,288728.72
+4,4,2023-10-08,Credit Card,Success,423798.58
+5,5,2024-03-20,Debit Card,Success,720420.42
+6,6,2022-04-03,Cash on Delivery,Success,171040.82
+7,7,2022-07-26,Debit Card,Success,84041.82
+8,8,2024-07-26,Cash on Delivery,Success,51853.12
+9,9,2024-08-24,Credit Card,Failed,298196.43
+10,10,2022-12-15,Wallet,Success,43107.12
+11,11,2024-09-16,Net Banking,Failed,142786.8
+12,12,2024-09-19,Net Banking,Success,121484.7
+13,13,2023-02-12,UPI,Success,41378.09
+14,14,2023-11-21,Net Banking,Success,96315.06
+15,15,2023-10-18,Cash on Delivery,Success,7814.7
+16,16,2022-01-28,Wallet,Refunded,20852.16
+17,17,2023-09-20,Debit Card,Pending,56775.2
+18,18,2024-07-20,UPI,Success,285035.88
+19,19,2022-02-19,Debit Card,Success,101074.47
+20,20,2022-09-01,Cash on Delivery,Success,57767.61
+21,21,2023-11-19,UPI,Failed,43322.48
+22,22,2024-02-01,Debit Card,Success,62257.28
+23,23,2024-05-06,UPI,Success,276365.12
+24,24,2023-01-18,Cash on Delivery,Success,14594.57
+25,25,2022-04-14,Credit Card,Success,29793.67
+26,26,2023-01-06,UPI,Success,58677.99
+27,27,2024-04-26,Debit Card,Failed,43703.98
+28,28,2023-09-07,UPI,Success,3258.23
+29,29,2024-03-17,UPI,Success,78237.32
+30,30,2022-08-13,Cash on Delivery,Success,59346.62
+31,31,2024-03-18,Debit Card,Refunded,123279.35
+32,32,2022-05-16,Cash on Delivery,Failed,45345.92
+33,33,2024-06-07,Cash on Delivery,Success,142176.24
+34,34,2022-09-01,Credit Card,Success,31993.45
+35,35,2022-05-13,Cash on Delivery,Success,225786.96
+36,36,2023-05-04,UPI,Failed,19247.1
+37,37,2023-04-11,Cash on Delivery,Success,32329.55
+38,38,2024-03-15,Cash on Delivery,Pending,47209.07
+39,39,2023-10-23,Net Banking,Pending,19559.33
+40,40,2023-03-13,Net Banking,Success,47844.94
+41,41,2022-03-17,Cash on Delivery,Success,58029.83
+42,42,2022-05-11,Wallet,Success,28929.84
+43,43,2022-12-02,Debit Card,Pending,14682.35
+44,44,2023-06-02,Debit Card,Success,101498.8
+45,45,2023-11-03,Net Banking,Success,391837.32
+46,46,2022-08-12,Wallet,Success,84532.94
+47,47,2024-04-28,Cash on Delivery,Success,882787.07
+48,48,2023-03-17,UPI,Refunded,391106.85
+49,49,2024-08-05,Cash on Delivery,Success,46363.99
+50,50,2022-04-11,Cash on Delivery,Success,57447.78
+51,51,2023-08-26,Cash on Delivery,Success,429395.13
+52,52,2023-02-27,UPI,Success,41475.35
+53,53,2024-01-12,UPI,Success,33716.16
+54,54,2022-04-19,UPI,Success,40661.01
+55,55,2022-08-21,Net Banking,Pending,57284.61
+56,56,2024-02-21,UPI,Success,403940.79
+57,57,2024-09-24,UPI,Failed,39426.13
+58,58,2023-07-28,Debit Card,Success,355316.12
+59,59,2022-10-03,Debit Card,Success,63836.62
+60,60,2024-08-02,Debit Card,Success,54329.01
+61,61,2023-08-04,Wallet,Success,38645.8
+62,62,2024-09-24,Wallet,Success,40934.28
+63,63,2023-03-07,Credit Card,Refunded,58678.06
+64,64,2022-11-30,Net Banking,Success,25556.09
+65,65,2022-02-26,Net Banking,Success,45402.48
+66,66,2022-03-27,UPI,Success,3736.92
+67,67,2023-03-29,Wallet,Success,32201.11
+68,68,2023-03-17,Debit Card,Success,248577.82
+69,69,2023-06-24,Net Banking,Pending,11340.44
+70,70,2022-02-28,Credit Card,Success,331311.24
+71,71,2024-02-22,UPI,Success,469741.68
+72,72,2024-02-07,Debit Card,Failed,28186.64
+73,73,2022-08-25,Credit Card,Success,43919.93
+74,74,2022-03-17,Wallet,Success,142712.7
+75,75,2023-04-18,Cash on Delivery,Success,11750.05
+76,76,2023-08-14,Net Banking,Success,5385.92
+77,77,2023-02-19,Debit Card,Refunded,11316.99
+78,78,2023-04-18,Credit Card,Success,14283.17
+79,79,2024-05-16,UPI,Success,464485.32
+80,80,2022-03-22,UPI,Success,41626.56
+81,81,2022-12-08,Wallet,Success,17277.3
+82,82,2023-07-01,Wallet,Success,7292.36
+83,83,2024-09-10,Wallet,Success,258127.92
+84,84,2022-06-01,UPI,Success,164533.24
+85,85,2024-02-18,Net Banking,Success,241380.7
+86,86,2024-02-14,Net Banking,Success,84377.78
+87,87,2024-06-23,Debit Card,Success,358289.6
+88,88,2024-09-21,Cash on Delivery,Success,42284.21
+89,89,2023-03-29,Cash on Delivery,Success,79829.04
+90,90,2022-12-28,Cash on Delivery,Success,172381.59
+91,91,2022-03-03,Credit Card,Success,13438.56
+92,92,2024-09-30,Credit Card,Failed,616228.31
+93,93,2023-04-19,Net Banking,Success,25041.39
+94,94,2023-04-06,Cash on Delivery,Success,280553.44
+95,95,2023-09-12,Net Banking,Success,379.33
+96,96,2024-04-11,Cash on Delivery,Success,337941.31
+97,97,2023-10-24,Cash on Delivery,Refunded,108697.68
+98,98,2023-06-21,Net Banking,Success,58533.04
+99,99,2022-10-18,Wallet,Refunded,176378.58
+100,100,2022-02-26,UPI,Refunded,165805.96
+101,101,2022-04-10,Net Banking,Success,71189.82
+102,102,2024-05-23,Wallet,Failed,288367.56
+103,103,2022-12-11,Cash on Delivery,Success,58726.72
+104,104,2022-11-14,Credit Card,Refunded,27436.94
+105,105,2023-09-05,Cash on Delivery,Success,20157.84
+106,106,2023-10-24,UPI,Success,2779.32
+107,107,2024-04-28,Credit Card,Pending,51189.52
+108,108,2023-11-18,Debit Card,Success,317829.74
+109,109,2022-07-04,Net Banking,Success,97796.65
+110,110,2022-05-21,Debit Card,Success,110411.28
+111,111,2023-07-08,Cash on Delivery,Success,227073.06
+112,112,2022-12-11,Debit Card,Success,38645.8
+113,113,2022-06-09,Cash on Delivery,Success,40416.41
+114,114,2024-04-10,Debit Card,Success,285035.88
+115,115,2023-01-10,Net Banking,Success,72676.59
+116,116,2024-02-11,Wallet,Success,16052.51
+117,117,2022-11-13,UPI,Failed,40368.36
+118,118,2022-07-20,Wallet,Success,9122.21
+119,119,2024-03-01,Debit Card,Pending,351873.99
+120,120,2024-09-17,UPI,Failed,401629.71

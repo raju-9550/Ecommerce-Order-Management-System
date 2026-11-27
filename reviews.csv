@@ -1,0 +1,121 @@
+review_id,customer_id,product_id,rating,review_text,review_date
+1,106,28,4,"Works well, would recommend to others.",2022-12-28
+2,107,37,3,"Exceeded my expectations, will buy again.",2023-09-15
+3,17,73,4,Customer service was very helpful.,2023-01-18
+4,115,88,1,"Great product, exactly as described.",2022-05-13
+5,81,101,4,"Great product, exactly as described.",2022-06-08
+6,119,110,2,Product stopped working after a week.,2023-05-14
+7,1,55,2,Perfect fit and looks amazing.,2022-06-16
+8,113,84,3,Not satisfied with the material used.,2024-07-15
+9,120,113,3,Good quality but delivery was a bit late.,2023-12-03
+10,47,33,1,"Average product, nothing special.",2023-12-13
+11,116,84,2,"Great product, exactly as described.",2023-03-13
+12,81,40,2,Fast shipping and great packaging.,2023-12-04
+13,12,91,1,"Great product, exactly as described.",2022-09-07
+14,62,10,2,Decent product for the price range.,2022-09-20
+15,67,88,4,"Great product, exactly as described.",2022-02-09
+16,90,44,1,"Item arrived damaged, had to return it.",2023-04-09
+17,89,17,4,Good quality but delivery was a bit late.,2022-09-23
+18,50,12,1,Good quality but delivery was a bit late.,2022-12-18
+19,48,113,3,Not satisfied with the material used.,2023-02-27
+20,100,105,2,"Poor quality, would not recommend.",2023-12-26
+21,19,9,5,Decent product for the price range.,2022-02-09
+22,79,84,2,Product stopped working after a week.,2023-01-26
+23,93,28,2,Love it! Using it every day.,2023-03-29
+24,79,88,4,"Item arrived damaged, had to return it.",2022-09-11
+25,12,115,1,Not satisfied with the material used.,2024-03-12
+26,16,76,4,"Average product, nothing special.",2023-04-16
+27,41,102,2,Excellent value for money!,2022-11-11
+28,83,11,2,"Exceeded my expectations, will buy again.",2023-10-09
+29,77,93,5,"Works well, would recommend to others.",2024-04-08
+30,89,4,3,Excellent value for money!,2023-07-16
+31,78,66,2,Perfect fit and looks amazing.,2023-03-09
+32,38,83,1,Customer service was very helpful.,2024-04-23
+33,31,64,4,Good quality but delivery was a bit late.,2022-10-05
+34,64,82,5,Good quality but delivery was a bit late.,2023-07-26
+35,114,2,3,Love it! Using it every day.,2022-12-22
+36,17,50,5,Fast shipping and great packaging.,2023-02-10
+37,70,88,2,Customer service was very helpful.,2023-05-29
+38,99,10,1,Decent product for the price range.,2022-04-11
+39,2,34,2,"Great product, exactly as described.",2022-04-03
+40,102,51,5,"Works well, would recommend to others.",2023-11-06
+41,92,65,4,Fast shipping and great packaging.,2024-01-20
+42,52,11,5,"Exceeded my expectations, will buy again.",2023-10-24
+43,20,36,1,"Works well, would recommend to others.",2022-04-22
+44,66,118,2,Customer service was very helpful.,2022-07-10
+45,69,42,4,Decent product for the price range.,2023-11-12
+46,98,107,1,"Works well, would recommend to others.",2024-01-17
+47,56,94,2,"Great product, exactly as described.",2022-10-09
+48,12,119,4,Good quality but delivery was a bit late.,2023-05-11
+49,79,78,1,"Works well, would recommend to others.",2023-12-15
+50,95,85,2,Good quality but delivery was a bit late.,2022-02-13
+51,91,18,1,Not satisfied with the material used.,2023-06-24
+52,45,67,5,Customer service was very helpful.,2024-05-23
+53,93,34,2,"Average product, nothing special.",2022-06-10
+54,96,100,3,Perfect fit and looks amazing.,2022-06-01
+55,99,116,1,"Average product, nothing special.",2024-05-07
+56,55,35,5,Good quality but delivery was a bit late.,2022-10-28
+57,92,74,1,Product stopped working after a week.,2023-05-13
+58,66,47,1,Product stopped working after a week.,2024-06-29
+59,73,22,3,Not satisfied with the material used.,2022-10-20
+60,99,14,5,"Poor quality, would not recommend.",2024-02-11
+61,15,30,5,"Great product, exactly as described.",2022-03-18
+62,110,111,1,Excellent value for money!,2022-03-20
+63,61,47,4,Love it! Using it every day.,2022-07-04
+64,23,120,1,"Exceeded my expectations, will buy again.",2024-05-03
+65,117,92,4,Excellent value for money!,2022-12-27
+66,32,54,3,"Works well, would recommend to others.",2024-05-26
+67,10,74,3,Good quality but delivery was a bit late.,2023-06-30
+68,87,116,1,Not satisfied with the material used.,2022-09-17
+69,103,67,1,Fast shipping and great packaging.,2022-04-12
+70,113,60,3,Customer service was very helpful.,2024-06-15
+71,40,42,1,"Exceeded my expectations, will buy again.",2023-05-14
+72,2,48,2,"Works well, would recommend to others.",2023-09-01
+73,101,39,5,Excellent value for money!,2023-05-22
+74,48,76,4,Customer service was very helpful.,2024-04-05
+75,26,94,5,Customer service was very helpful.,2024-04-26
+76,32,20,1,Love it! Using it every day.,2023-03-27
+77,4,30,5,"Average product, nothing special.",2023-11-14
+78,108,89,1,"Average product, nothing special.",2022-02-02
+79,98,85,4,"Item arrived damaged, had to return it.",2024-02-26
+80,94,40,1,Excellent value for money!,2023-07-28
+81,31,54,4,"Great product, exactly as described.",2022-06-26
+82,92,36,1,"Great product, exactly as described.",2022-09-26
+83,115,109,5,Fast shipping and great packaging.,2024-01-19
+84,115,48,4,Perfect fit and looks amazing.,2022-04-28
+85,75,13,5,Not satisfied with the material used.,2023-11-15
+86,105,51,1,Decent product for the price range.,2023-09-05
+87,8,56,2,Excellent value for money!,2022-11-26
+88,34,109,3,Love it! Using it every day.,2024-05-01
+89,51,90,3,"Average product, nothing special.",2023-05-10
+90,35,30,1,Excellent value for money!,2022-06-20
+91,100,99,5,Good quality but delivery was a bit late.,2022-07-10
+92,14,22,4,Product stopped working after a week.,2022-12-19
+93,53,16,5,"Average product, nothing special.",2024-03-30
+94,27,58,3,Product stopped working after a week.,2022-10-30
+95,110,16,1,Not satisfied with the material used.,2024-05-07
+96,88,39,5,"Great product, exactly as described.",2022-09-09
+97,107,110,3,Not satisfied with the material used.,2022-05-05
+98,92,32,3,Fast shipping and great packaging.,2023-07-11
+99,7,87,3,"Works well, would recommend to others.",2024-05-20
+100,23,4,4,"Item arrived damaged, had to return it.",2023-05-10
+101,72,96,5,Excellent value for money!,2022-05-08
+102,60,14,2,Good quality but delivery was a bit late.,2022-02-13
+103,8,107,2,Not satisfied with the material used.,2022-08-22
+104,106,52,3,"Poor quality, would not recommend.",2023-11-08
+105,83,11,5,Decent product for the price range.,2022-10-24
+106,118,105,1,"Great product, exactly as described.",2022-04-08
+107,26,116,4,Customer service was very helpful.,2022-06-12
+108,12,116,3,Good quality but delivery was a bit late.,2022-03-16
+109,60,7,2,Love it! Using it every day.,2023-09-11
+110,56,106,4,Product stopped working after a week.,2022-03-03
+111,49,88,4,Not satisfied with the material used.,2023-01-29
+112,28,117,2,"Works well, would recommend to others.",2022-11-14
+113,58,114,2,"Great product, exactly as described.",2023-10-22
+114,80,79,2,"Poor quality, would not recommend.",2022-11-30
+115,64,53,5,Product stopped working after a week.,2022-04-04
+116,12,36,4,Not satisfied with the material used.,2023-04-06
+117,26,83,5,Excellent value for money!,2023-11-08
+118,103,70,1,Fast shipping and great packaging.,2024-04-11
+119,92,46,4,"Exceeded my expectations, will buy again.",2024-04-11
+120,63,45,5,"Exceeded my expectations, will buy again.",2022-12-27
